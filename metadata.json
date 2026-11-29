@@ -1,0 +1,6 @@
+{
+  "name": "Order Of Adjective Adventure 3D",
+  "description": "Multimedia Pembelajaran Interaktif berbasis Game Edukasi 3D Bahasa Inggris bertema petualangan pantai untuk menguasai pola Order of Adjectives (OSASCOMP) dan kuis balok kata 3D.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
